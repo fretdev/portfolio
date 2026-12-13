@@ -1,0 +1,12 @@
+{
+  "tailwindCSS.experimental.configFile": "src/app/globals.css",
+  "tailwindCSS.files.exclude": [
+    "**/.git/**",
+    "**/node_modules/**",
+    "**/.next/**"
+  ],
+  "tailwindCSS.classFunctions": ["cn", "clsx", "cva", "twMerge"],
+  "editor.quickSuggestions": {
+    "strings": "on"
+  }
+}
