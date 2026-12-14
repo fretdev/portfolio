@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ahmed Prosper Ibrahim | Software and AI Engineer Portfolio
 
-## Getting Started
+A modern, interactive personal portfolio engineered to showcase scalable backend architectures, intelligent AI applications, and full stack web engineering. Built with Next.js 16, React 19, TypeScript, Tailwind CSS, and interactive 3D WebGL components.
 
-First, run the development server:
+**Live Site:** [fretdev.vercel.app](https://fretdev.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This portfolio serves as a central hub for my engineering work, featuring an interactive Bento Grid layout, real time 3D WebGL globe visualization, smooth motion choreography, and responsive project showcases. Rather than relying on outdated starter templates, the codebase is configured for modern React 19 concurrency and Next.js App Router performance.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Key Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Interactive Bento Grid Architecture:** Modular, responsive grid highlighting core engineering principles, collaboration focus, and system design philosophy.
+- **3D WebGL Globe Visualization:** Custom configured Three.js and React Three Fiber globe rendering global network arcs with smooth camera controls.
+- **Dynamic Tech Stack Showcase:** Seamless, pause on hover infinite marquee displaying backend, frontend, database, and cloud technologies.
+- **Micro Interactions and Feedback:** One click clipboard email copy paired with custom Lottie vector animations and fluid Framer Motion transitions.
+- **Responsive Performance:** Optimized asset loading, dynamic client side rendering for heavy WebGL modules, and clean layout scaling across mobile, tablet, and desktop viewports.
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js 16 (App Router, Turbopack)
+- **Frontend:** React 19, TypeScript, Tailwind CSS v4
+- **3D and Animation:** Three.js, Three Globe, React Three Fiber, Framer Motion, Lottie React
+- **UI and Icons:** Lucide React, Aceternity UI primitives
+- **Deployment:** Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Featured Engineering Highlights
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **AgroFlow:** Agricultural supply chain and logistics platform built with Java, Spring Boot, PostgreSQL, Next.js, and TypeScript to connect farmers, transporters, and marketers.
+- **Cognera:** Intelligent AI study companion engineered with a Python FastAPI backend and Next.js frontend.
+- **SusuVault:** Decentralized rotational savings protocol built with Rust smart contracts on Stellar Soroban and a Next.js web interface.
+- **FretMart:** Enterprise commerce backend featuring Java, Spring Boot, PostgreSQL, Flyway migrations, JWT security, and JUnit 5 testing.
 
-## Deploy on Vercel
+## Local Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To run this project locally on your machine:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/fretdev/portfolio.git
+   cd YOUR_REPO_NAME
+   ```
+2. **Install dependencies:**
+   ```bash
+   pnpm install
+   ```
+3. **Start the development server:**
+   ```bash
+   pnpm dev
+   ```
+   Open `http://localhost:3000` in your browser to view the application.
+4. **Build for production:**
+   ```bash
+   pnpm build
+   ```
+
+## Contact
+
+- **Portfolio:** [fretdev.vercel.app](https://fretdev.vercel.app)
+- **Email:** ahmedibrahimprosper22@gmail.com
