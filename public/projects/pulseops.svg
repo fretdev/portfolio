@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141311"/>
+  <rect x="28" y="28" width="744" height="444" rx="20" fill="#1D1B18" stroke="#353027" stroke-width="1.5"/>
+  <text x="60" y="78" fill="#CBB486" font-family="ui-monospace, monospace" font-size="12">PULSEOPS ERP  •  INVENTORY CORE</text>
+  <rect x="60" y="100" width="680" height="56" rx="12" fill="#141311" stroke="#353027"/>
+  <text x="84" y="133" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Warehouse SKU</text>
+  <text x="274" y="133" fill="#A7A196" font-family="system-ui, sans-serif" font-size="13">Stock Level</text>
+  <text x="454" y="133" fill="#A7A196" font-family="system-ui, sans-serif" font-size="13">Supplier Sync</text>
+  <text x="634" y="133" fill="#A7A196" font-family="system-ui, sans-serif" font-size="13">Status</text>
+  <rect x="60" y="172" width="680" height="58" rx="12" fill="#141311" stroke="#353027"/>
+  <text x="84" y="206" fill="#F0EDE5" font-family="ui-monospace, monospace" font-size="13">SKU_AG_4021</text>
+  <rect x="274" y="196" width="128" height="10" rx="5" fill="#26221D"/>
+  <rect x="274" y="196" width="104" height="10" rx="5" fill="#B69A68"/>
+  <text x="454" y="206" fill="#A7A196" font-family="ui-monospace, monospace" font-size="12">2m ago</text>
+  <rect x="626" y="188" width="88" height="26" rx="13" fill="#B69A68" fill-opacity="0.18" stroke="#B69A68" stroke-opacity="0.5"/>
+  <text x="646" y="205" fill="#CBB486" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Healthy</text>
+  <rect x="60" y="244" width="680" height="58" rx="12" fill="#141311" stroke="#353027"/>
+  <text x="84" y="278" fill="#F0EDE5" font-family="ui-monospace, monospace" font-size="13">SKU_WH_1184</text>
+  <rect x="274" y="268" width="128" height="10" rx="5" fill="#26221D"/>
+  <rect x="274" y="268" width="76" height="10" rx="5" fill="#CBB486"/>
+  <text x="454" y="278" fill="#A7A196" font-family="ui-monospace, monospace" font-size="12">5m ago</text>
+  <rect x="626" y="260" width="88" height="26" rx="13" fill="#26221D" stroke="#353027"/>
+  <text x="644" y="277" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Reorder</text>
+  <rect x="60" y="316" width="680" height="58" rx="12" fill="#141311" stroke="#353027"/>
+  <text x="84" y="350" fill="#F0EDE5" font-family="ui-monospace, monospace" font-size="13">SKU_LG_9050</text>
+  <rect x="274" y="340" width="128" height="10" rx="5" fill="#26221D"/>
+  <rect x="274" y="340" width="118" height="10" rx="5" fill="#B69A68"/>
+  <text x="454" y="350" fill="#A7A196" font-family="ui-monospace, monospace" font-size="12">Just now</text>
+  <rect x="626" y="332" width="88" height="26" rx="13" fill="#B69A68" fill-opacity="0.18" stroke="#B69A68" stroke-opacity="0.5"/>
+  <text x="646" y="349" fill="#CBB486" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Healthy</text>
+  <text x="60" y="424" fill="#A7A196" font-family="ui-monospace, monospace" font-size="12">Django REST  •  PostgreSQL  •  Docker  •  RBAC Audit</text>
+</svg>

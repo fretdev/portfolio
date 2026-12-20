@@ -1,5 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   motion,
   AnimatePresence,
@@ -20,6 +22,14 @@ export const FloatingNav = ({
   }[];
   className?: string;
 }) => {
+  const pathname = usePathname();
+  const isHome = pathname === "/";
+  const resolveHref = (link: string) => {
+    if (link.startsWith("#") && !isHome) {
+      return `/${link}`;
+    }
+    return link;
+  };
   const { scrollYProgress } = useScroll();
   const [visible, setVisible] = useState(true);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -90,25 +100,25 @@ export const FloatingNav = ({
           {/* Desktop Floating Glass Bar */}
           <div className="hidden sm:flex items-center justify-center gap-2 px-6 py-3 rounded-2xl border border-brand-border bg-surface/95">
             {navItems.map((navItem, idx) => (
-              <a
+              <Link
                 key={`desktop-link-${idx}`}
-                href={navItem.link}
+                href={resolveHref(navItem.link)}
                 className="px-3.5 py-1.5 text-sm font-medium text-white-100 hover:text-white-200 transition-colors whitespace-nowrap"
               >
                 {navItem.name}
-              </a>
+              </Link>
             ))}
           </div>
 
           {/* Mobile Header Bar */}
           <div className="sm:hidden flex items-center justify-between pl-4 pr-2.5 py-2 rounded-2xl border border-brand-border bg-surface/95">
-            <a
-              href="#"
+            <Link
+              href={isHome ? "#" : "/"}
               onClick={() => setMobileOpen(false)}
               className="text-sm font-semibold tracking-tight text-white-200"
             >
               Prosper<span className="text-accent">.</span>
-            </a>
+            </Link>
 
             {/* Morphing 2-Line Hamburger Button */}
             <button
@@ -161,10 +171,8 @@ export const FloatingNav = ({
             {/* Clean Navigation Links */}
             <div className="flex flex-col gap-2">
               {navItems.map((navItem, idx) => (
-                <motion.a
+                <motion.div
                   key={`mobile-link-${idx}`}
-                  href={navItem.link}
-                  onClick={() => setMobileOpen(false)}
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 10 }}
@@ -174,11 +182,16 @@ export const FloatingNav = ({
                     stiffness: 300,
                     damping: 26,
                   }}
-                  className="group flex items-center justify-between py-4 border-b border-brand-border text-2xl font-semibold tracking-tight text-white-100 hover:text-white-200 active:scale-[0.99] transition-all"
                 >
-                  <span>{navItem.name}</span>
-                  <ArrowUpRight className="w-5 h-5 text-white-100 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-                </motion.a>
+                  <Link
+                    href={resolveHref(navItem.link)}
+                    onClick={() => setMobileOpen(false)}
+                    className="group flex items-center justify-between py-4 border-b border-brand-border text-2xl font-semibold tracking-tight text-white-100 hover:text-white-200 active:scale-[0.99] transition-all"
+                  >
+                    <span>{navItem.name}</span>
+                    <ArrowUpRight className="w-5 h-5 text-white-100 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                  </Link>
+                </motion.div>
               ))}
             </div>
 

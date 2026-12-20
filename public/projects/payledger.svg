@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141311"/>
+  <rect x="28" y="28" width="744" height="444" rx="20" fill="#1D1B18" stroke="#353027" stroke-width="1.5"/>
+  <rect x="28" y="28" width="744" height="52" rx="20" fill="#26221D"/>
+  <rect x="28" y="60" width="744" height="20" fill="#26221D"/>
+  <line x1="28" y1="80" x2="772" y2="80" stroke="#353027" stroke-width="1"/>
+  <circle cx="58" cy="54" r="5" fill="#756B5B"/>
+  <circle cx="76" cy="54" r="5" fill="#756B5B" fill-opacity="0.55"/>
+  <circle cx="94" cy="54" r="5" fill="#756B5B" fill-opacity="0.3"/>
+  <rect x="128" y="45" width="168" height="18" rx="6" fill="#1D1B18" stroke="#353027"/>
+  <text x="142" y="58" fill="#A7A196" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">api.payledger.ng/v2/ledger</text>
+  <rect x="652" y="43" width="96" height="22" rx="11" fill="#B69A68" fill-opacity="0.16" stroke="#B69A68" stroke-opacity="0.5"/>
+  <text x="670" y="58" fill="#CBB486" font-family="system-ui, sans-serif" font-size="11" font-weight="600">200 OK</text>
+  <rect x="56" y="106" width="212" height="106" rx="14" fill="#141311" stroke="#353027"/>
+  <text x="76" y="134" fill="#A7A196" font-family="system-ui, sans-serif" font-size="12">DAILY SETTLEMENT</text>
+  <text x="76" y="168" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="28" font-weight="700">$4.82M</text>
+  <text x="76" y="192" fill="#B69A68" font-family="ui-monospace, monospace" font-size="12">99.998% idempotent</text>
+  <rect x="292" y="106" width="212" height="106" rx="14" fill="#141311" stroke="#353027"/>
+  <text x="312" y="134" fill="#A7A196" font-family="system-ui, sans-serif" font-size="12">P99 LATENCY</text>
+  <text x="312" y="168" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="28" font-weight="700">18.4ms</text>
+  <text x="312" y="192" fill="#A7A196" font-family="ui-monospace, monospace" font-size="12">Spring Boot + Postgres</text>
+  <rect x="528" y="106" width="216" height="106" rx="14" fill="#141311" stroke="#353027"/>
+  <text x="548" y="134" fill="#A7A196" font-family="system-ui, sans-serif" font-size="12">LEDGER ENTRIES</text>
+  <text x="548" y="168" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="28" font-weight="700">1.94M</text>
+  <text x="548" y="192" fill="#B69A68" font-family="ui-monospace, monospace" font-size="12">Double entry verified</text>
+  <rect x="56" y="236" width="424" height="208" rx="14" fill="#141311" stroke="#353027"/>
+  <text x="76" y="266" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Settlement Throughput</text>
+  <path d="M76 392 L134 360 L192 372 L250 326 L308 338 L366 296 L424 310 L456 284" stroke="#B69A68" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 392 L134 360 L192 372 L250 326 L308 338 L366 296 L424 310 L456 284 L456 420 L76 420 Z" fill="url(#goldFade)"/>
+  <rect x="504" y="236" width="240" height="208" rx="14" fill="#141311" stroke="#353027"/>
+  <text x="524" y="266" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Audit Stream</text>
+  <rect x="524" y="286" width="200" height="34" rx="8" fill="#1D1B18" stroke="#353027"/>
+  <text x="536" y="307" fill="#CBB486" font-family="ui-monospace, monospace" font-size="11">TXN_8841  SETTLED</text>
+  <rect x="524" y="332" width="200" height="34" rx="8" fill="#1D1B18" stroke="#353027"/>
+  <text x="536" y="353" fill="#F0EDE5" font-family="ui-monospace, monospace" font-size="11">TXN_8842  LOCKED</text>
+  <rect x="524" y="378" width="200" height="34" rx="8" fill="#1D1B18" stroke="#353027"/>
+  <text x="536" y="399" fill="#A7A196" font-family="ui-monospace, monospace" font-size="11">TXN_8843  VERIFIED</text>
+  <defs>
+    <linearGradient id="goldFade" x1="266" y1="284" x2="266" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B69A68" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#B69A68" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

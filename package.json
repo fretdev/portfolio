@@ -18,9 +18,11 @@
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
+    "resend": "^6.50.0",
     "tailwind-merge": "^3.7.3",
     "three": "^0.187.0",
-    "three-globe": "^2.45.7"
+    "three-globe": "^2.45.7",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

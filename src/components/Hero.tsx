@@ -1,14 +1,18 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { Navigation } from "lucide-react";
+import { FileText, Navigation } from "lucide-react";
 import { Spotlight } from "./ui/Spotlight";
 import { TextGenerateEffect } from "./ui/TextGenerateEffect";
 import { MagicButton } from "./ui/MagicButton";
+import { ResumeModal } from "./ResumeModal";
 
 export default function Hero() {
+  const [resumeOpen, setResumeOpen] = useState(false);
+
   return (
     <section className="relative flex min-h-dvh w-full items-center overflow-hidden bg-black-100 pt-24 pb-12 sm:pt-28 lg:pt-24 lg:pb-16">
       {/* Ambient Spotlights */}
@@ -65,14 +69,24 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.35, ease: "easeOut" }}
+              className="flex flex-wrap items-center justify-center gap-3.5 lg:justify-start"
             >
-              <Link href="#projects">
+              <Link href="/projects">
                 <MagicButton
                   title="Show my work"
                   icon={<Navigation className="h-4 w-4" fill="currentColor" />}
                   position="right"
                 />
               </Link>
+
+              <button
+                type="button"
+                onClick={() => setResumeOpen(true)}
+                className="inline-flex h-12 cursor-pointer items-center justify-center gap-2 rounded-lg border border-brand-border bg-surface/85 px-6 text-sm font-medium text-white-200 backdrop-blur-sm transition-colors duration-200 hover:border-accent/55 hover:bg-elevated focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              >
+                <FileText className="h-4 w-4 text-accent" />
+                <span>Resume</span>
+              </button>
             </motion.div>
           </div>
 
@@ -121,6 +135,8 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-20 bg-gradient-to-t from-black-100 to-transparent"
       />
+
+      <ResumeModal isOpen={resumeOpen} onClose={() => setResumeOpen(false)} />
     </section>
   );
 }

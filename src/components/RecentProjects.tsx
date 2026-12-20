@@ -1,16 +1,20 @@
-import { Navigation } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Navigation } from "lucide-react";
 import { projects } from "../data";
 import { PinContainer } from "./ui/3d-pin";
+import { MagicButton } from "./ui/MagicButton";
 
 const RecentProjects = () => {
+  const featuredProjects = projects.slice(0, 4);
+
   return (
-    <div className="py-20" id="projects">
-      <h1 className="heading">
+    <section className="py-20" id="projects">
+      <h2 className="heading">
         A small selection of{" "}
         <span className="text-accent">recent projects</span>
-      </h1>
+      </h2>
       <div className="grid grid-cols-1 lg:grid-cols-2 place-items-center p-4 gap-x-12 gap-y-10 mt-10 max-w-6xl mx-auto">
-        {projects.map(({ id, title, des, img, iconLists, link }) => (
+        {featuredProjects.map(({ id, title, des, img, iconLists, link }) => (
           <div
             className="sm:h-[36rem] h-[30rem] flex items-center justify-center w-full max-w-[520px]"
             key={id}
@@ -24,9 +28,9 @@ const RecentProjects = () => {
                 />
               </div>
 
-              <h1 className="font-bold lg:text-2xl md:text-xl text-base line-clamp-1">
+              <h3 className="font-bold lg:text-2xl md:text-xl text-base line-clamp-1">
                 {title}
-              </h1>
+              </h3>
 
               <p className="mt-[1vh] mb-[1vh] text-sm font-light text-white-100 line-clamp-2 lg:text-lg lg:font-normal">
                 {des}
@@ -58,7 +62,19 @@ const RecentProjects = () => {
           </div>
         ))}
       </div>
-    </div>
+
+      <div className="mt-10 flex justify-center">
+        <Link href="/projects" className="w-full max-w-xs sm:w-auto">
+          <MagicButton
+            title="View All Projects"
+            icon={
+              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+            }
+            position="right"
+          />
+        </Link>
+      </div>
+    </section>
   );
 };
 

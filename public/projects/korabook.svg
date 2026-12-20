@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141311"/>
+  <rect x="28" y="28" width="744" height="444" rx="20" fill="#1D1B18" stroke="#353027" stroke-width="1.5"/>
+  <text x="64" y="84" fill="#CBB486" font-family="system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="2">KORABOOK STUDIO</text>
+  <text x="64" y="122" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="26" font-weight="700">Client Bookings &amp; Availability</text>
+  <rect x="64" y="152" width="420" height="284" rx="16" fill="#141311" stroke="#353027"/>
+  <text x="88" y="186" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">October Schedule</text>
+  <g fill="#26221D" stroke="#353027">
+    <rect x="88" y="206" width="52" height="44" rx="8"/>
+    <rect x="150" y="206" width="52" height="44" rx="8"/>
+    <rect x="212" y="206" width="52" height="44" rx="8" fill="#B69A68" fill-opacity="0.22" stroke="#B69A68"/>
+    <rect x="274" y="206" width="52" height="44" rx="8"/>
+    <rect x="336" y="206" width="52" height="44" rx="8"/>
+    <rect x="398" y="206" width="52" height="44" rx="8"/>
+    <rect x="88" y="264" width="52" height="44" rx="8"/>
+    <rect x="150" y="264" width="52" height="44" rx="8" fill="#B69A68" fill-opacity="0.22" stroke="#B69A68"/>
+    <rect x="212" y="264" width="52" height="44" rx="8"/>
+    <rect x="274" y="264" width="52" height="44" rx="8"/>
+    <rect x="336" y="264" width="52" height="44" rx="8" fill="#B69A68" fill-opacity="0.22" stroke="#B69A68"/>
+    <rect x="398" y="264" width="52" height="44" rx="8"/>
+    <rect x="88" y="322" width="52" height="44" rx="8"/>
+    <rect x="150" y="322" width="52" height="44" rx="8"/>
+    <rect x="212" y="322" width="52" height="44" rx="8"/>
+    <rect x="274" y="322" width="52" height="44" rx="8" fill="#B69A68" fill-opacity="0.22" stroke="#B69A68"/>
+    <rect x="336" y="322" width="52" height="44" rx="8"/>
+    <rect x="398" y="322" width="52" height="44" rx="8"/>
+  </g>
+  <text x="88" y="406" fill="#A7A196" font-family="system-ui, sans-serif" font-size="12">Automated deposit invoicing synced to studio calendar</text>
+  <rect x="508" y="152" width="228" height="284" rx="16" fill="#141311" stroke="#353027"/>
+  <text x="530" y="186" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Confirmed Sessions</text>
+  <rect x="530" y="206" width="184" height="62" rx="10" fill="#1D1B18" stroke="#353027"/>
+  <text x="546" y="232" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Editorial Shoot</text>
+  <text x="546" y="252" fill="#B69A68" font-family="ui-monospace, monospace" font-size="11">10:00 WAT  •  Paid</text>
+  <rect x="530" y="282" width="184" height="62" rx="10" fill="#1D1B18" stroke="#353027"/>
+  <text x="546" y="308" fill="#F0EDE5" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Brand Campaign</text>
+  <text x="546" y="328" fill="#A7A196" font-family="ui-monospace, monospace" font-size="11">14:30 WAT  •  Synced</text>
+  <rect x="530" y="358" width="184" height="54" rx="10" fill="#B69A68"/>
+  <text x="562" y="390" fill="#141311" font-family="system-ui, sans-serif" font-size="13" font-weight="700">New Reservation</text>
+</svg>
