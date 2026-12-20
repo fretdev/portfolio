@@ -7,7 +7,7 @@ const RecentProjects = () => {
     <div className="py-20" id="projects">
       <h1 className="heading">
         A small selection of{" "}
-        <span className="text-purple">recent projects</span>
+        <span className="text-accent">recent projects</span>
       </h1>
       <div className="grid grid-cols-1 lg:grid-cols-2 place-items-center p-4 gap-x-12 gap-y-10 mt-10 max-w-6xl mx-auto">
         {projects.map(({ id, title, des, img, iconLists, link }) => (
@@ -16,16 +16,11 @@ const RecentProjects = () => {
             key={id}
           >
             <PinContainer title={link} href={link}>
-              <div className="relative flex items-center justify-center sm:w-[460px] w-[76vw] overflow-hidden sm:h-[30vh] h-[24vh] mb-8 rounded-2xl lg:rounded-3xl bg-[#13162D]">
-                <img
-                  src="/bg.png"
-                  alt="bgimg"
-                  className="w-full h-full object-cover opacity-80"
-                />
+              <div className="relative flex items-center justify-center sm:w-[460px] w-[76vw] aspect-[16/10] overflow-hidden mb-8 rounded-2xl lg:rounded-3xl bg-surface border border-white/10">
                 <img
                   src={img}
                   alt={title}
-                  className="z-10 absolute inset-0 m-auto w-[90%] h-[90%] object-contain rounded-xl transition-transform duration-300 group-hover/pin:scale-105"
+                  className="w-full h-full object-cover object-top rounded-2xl lg:rounded-3xl transition-transform duration-300 group-hover/pin:scale-[1.03]"
                 />
               </div>
 
@@ -33,13 +28,7 @@ const RecentProjects = () => {
                 {title}
               </h1>
 
-              <p
-                className="lg:text-lg lg:font-normal font-light text-sm line-clamp-2"
-                style={{
-                  color: "#BEC1DD",
-                  margin: "1vh 0",
-                }}
-              >
+              <p className="mt-[1vh] mb-[1vh] text-sm font-light text-white-100 line-clamp-2 lg:text-lg lg:font-normal">
                 {des}
               </p>
 
@@ -48,7 +37,7 @@ const RecentProjects = () => {
                   {iconLists.map((icon, index) => (
                     <div
                       key={index}
-                      className="border border-white/[.2] rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center"
+                      className="border border-brand-border rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center"
                       style={{
                         transform: `translateX(-${5 * index + 2}px)`,
                       }}
@@ -59,13 +48,10 @@ const RecentProjects = () => {
                 </div>
 
                 <div className="flex justify-center items-center">
-                  <p className="flex lg:text-xl md:text-xs text-sm text-purple">
+                  <p className="flex lg:text-xl md:text-xs text-sm text-accent">
                     Check Live Site
                   </p>
-                  <Navigation
-                    className="ms-3 w-4 h-4 fill-[#cbacf9]"
-                    color="#cbacf9"
-                  />
+                  <Navigation className="ms-3 w-4 h-4 text-accent" />
                 </div>
               </div>
             </PinContainer>

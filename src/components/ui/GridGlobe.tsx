@@ -7,7 +7,7 @@ const World = dynamic(() => import("../ui/Globe").then((m) => m.World), {
   ssr: false,
 });
 
-const colors = ["#06b6d4", "#3b82f6", "#6366f1"];
+const colors = ["#B69A68", "#CBB486", "#756B5B"];
 
 const sampleArcs = [
   {
@@ -375,18 +375,18 @@ const sampleArcs = [
 export function GlobeDemo() {
   const globeConfig = {
     pointSize: 4,
-    globeColor: "#062056",
+    globeColor: "#1D1B18",
     showAtmosphere: true,
-    atmosphereColor: "#FFFFFF",
+    atmosphereColor: "#B69A68",
     atmosphereAltitude: 0.1,
-    emissive: "#062056",
+    emissive: "#141311",
     emissiveIntensity: 0.1,
     shininess: 0.9,
-    polygonColor: "rgba(255,255,255,0.7)",
-    ambientLight: "#38bdf8",
-    directionalLeftLight: "#ffffff",
-    directionalTopLight: "#ffffff",
-    pointLight: "#ffffff",
+    polygonColor: "rgba(240,237,229,0.7)",
+    ambientLight: "#B69A68",
+    directionalLeftLight: "#F0EDE5",
+    directionalTopLight: "#F0EDE5",
+    pointLight: "#F0EDE5",
     arcTime: 1000,
     arcLength: 0.9,
     rings: 1,

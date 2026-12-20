@@ -88,12 +88,12 @@ export const FloatingNav = ({
           )}
         >
           {/* Desktop Floating Glass Bar */}
-          <div className="hidden sm:flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-white/[0.12] bg-[#04071D]/80 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.45),inset_0_1px_0_0_rgba(255,255,255,0.14)]">
+          <div className="hidden sm:flex items-center justify-center gap-2 px-6 py-3 rounded-2xl border border-brand-border bg-surface/95">
             {navItems.map((navItem, idx) => (
               <a
                 key={`desktop-link-${idx}`}
                 href={navItem.link}
-                className="px-3.5 py-1.5 text-sm font-medium text-neutral-300 hover:text-white transition-colors whitespace-nowrap"
+                className="px-3.5 py-1.5 text-sm font-medium text-white-100 hover:text-white-200 transition-colors whitespace-nowrap"
               >
                 {navItem.name}
               </a>
@@ -101,13 +101,13 @@ export const FloatingNav = ({
           </div>
 
           {/* Mobile Header Bar */}
-          <div className="sm:hidden flex items-center justify-between pl-4 pr-2.5 py-2 rounded-2xl border border-white/[0.14] bg-[#04071D]/80 backdrop-blur-2xl shadow-[0_12px_36px_rgba(0,0,0,0.5),inset_0_1px_0_0_rgba(255,255,255,0.16)]">
+          <div className="sm:hidden flex items-center justify-between pl-4 pr-2.5 py-2 rounded-2xl border border-brand-border bg-surface/95">
             <a
               href="#"
               onClick={() => setMobileOpen(false)}
-              className="text-sm font-semibold tracking-tight text-white"
+              className="text-sm font-semibold tracking-tight text-white-200"
             >
-              Prosper<span className="text-purple">.</span>
+              Prosper<span className="text-accent">.</span>
             </a>
 
             {/* Morphing 2-Line Hamburger Button */}
@@ -119,8 +119,8 @@ export const FloatingNav = ({
               className={cn(
                 "relative flex h-10 w-10 items-center justify-center rounded-xl border transition-all duration-200 active:scale-95",
                 mobileOpen
-                  ? "border-purple/40 bg-purple/15 text-white"
-                  : "border-white/[0.08] bg-white/[0.04] text-neutral-200 hover:bg-white/[0.08]"
+                  ? "border-accent/40 bg-accent/15 text-white-200"
+                  : "border-brand-border bg-elevated/60 text-white-100 hover:bg-elevated"
               )}
             >
               <div className="relative w-4 h-3 flex flex-col justify-between items-center">
@@ -156,7 +156,7 @@ export const FloatingNav = ({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-[5000] h-dvh w-full bg-[#04071D]/80 backdrop-blur-2xl sm:hidden flex flex-col justify-between px-7 pt-28 pb-10"
+            className="fixed inset-0 z-[5000] h-dvh w-full bg-background/95 sm:hidden flex flex-col justify-between px-7 pt-28 pb-10"
           >
             {/* Clean Navigation Links */}
             <div className="flex flex-col gap-2">
@@ -174,10 +174,10 @@ export const FloatingNav = ({
                     stiffness: 300,
                     damping: 26,
                   }}
-                  className="group flex items-center justify-between py-4 border-b border-white/[0.08] text-2xl font-semibold tracking-tight text-neutral-200 hover:text-white active:scale-[0.99] transition-all"
+                  className="group flex items-center justify-between py-4 border-b border-brand-border text-2xl font-semibold tracking-tight text-white-100 hover:text-white-200 active:scale-[0.99] transition-all"
                 >
                   <span>{navItem.name}</span>
-                  <ArrowUpRight className="w-5 h-5 text-neutral-500 group-hover:text-purple group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                  <ArrowUpRight className="w-5 h-5 text-white-100 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </motion.a>
               ))}
             </div>
@@ -187,10 +187,10 @@ export const FloatingNav = ({
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.2 }}
-              className="flex items-center justify-between text-xs text-neutral-400 pt-4 border-t border-white/[0.08]"
+              className="flex items-center justify-between text-xs text-white-100 pt-4 border-t border-brand-border"
             >
               <span>Available for engineering roles</span>
-              <span className="text-purple font-medium">Lagos, NG</span>
+              <span className="text-accent font-medium">Lagos, NG</span>
             </motion.div>
           </motion.div>
         )}

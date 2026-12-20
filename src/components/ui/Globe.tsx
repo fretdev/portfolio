@@ -68,12 +68,12 @@ export function Globe({ globeConfig, data }: WorldProps) {
 
   const defaultProps = {
     pointSize: 1,
-    atmosphereColor: "#ffffff",
+    atmosphereColor: "#F0EDE5",
     showAtmosphere: true,
     atmosphereAltitude: 0.1,
-    polygonColor: "rgba(255,255,255,0.7)",
-    globeColor: "#1d072e",
-    emissive: "#000000",
+    polygonColor: "rgba(240,237,229,0.7)",
+    globeColor: "#1D1B18",
+    emissive: "#141311",
     emissiveIntensity: 0.1,
     shininess: 0.9,
     arcTime: 2000,

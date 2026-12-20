@@ -80,14 +80,9 @@ export const BentoGridItem = ({
   return (
     <div
       className={cn(
-        "row-span-1 relative overflow-hidden rounded-3xl border border-white/[0.1] group/bento hover:shadow-xl transition duration-200 shadow-input dark:shadow-none justify-between flex flex-col space-y-4",
+        "row-span-1 relative overflow-hidden rounded-3xl border border-brand-border group/bento transition duration-200 justify-between flex flex-col space-y-4 bg-surface",
         className,
       )}
-      style={{
-        background: "rgb(4,7,29)",
-        backgroundColor:
-          "linear-gradient(90deg, rgba(4,7,29,1) 0%, rgba(12,14,35,1) 100%)",
-      }}
     >
       <div className={`${id === 6 && "flex justify-center"} h-full w-full`}>
         <div className="w-full h-full absolute">
@@ -113,7 +108,7 @@ export const BentoGridItem = ({
           )}
         </div>
         {id === 6 && (
-          <BackgroundGradientAnimation>
+          <BackgroundGradientAnimation interactive={false}>
             <div className="absolute z-50 inset-0 flex items-center justify-center text-white font-bold px-4 pointer-events-none text-3xl text-center md:text-4xl lg:text-7xl" />
           </BackgroundGradientAnimation>
         )}
@@ -128,7 +123,7 @@ export const BentoGridItem = ({
           )}
         >
           <div className="relative z-20">
-            <div className="font-sans font-extralight md:max-w-32 md:text-xs lg:text-base text-sm text-[#C1C2D3] z-10">
+            <div className="font-sans font-extralight md:max-w-32 md:text-xs lg:text-base text-sm text-white-100 z-10">
               {description}
             </div>
 
@@ -148,7 +143,7 @@ export const BentoGridItem = ({
                 ].map((item, idx) => (
                   <span
                     key={`${item}-${idx}`}
-                    className="whitespace-nowrap rounded-lg border border-white/[0.08] bg-[#10132E] px-3 py-1.5 text-xs font-medium text-[#C1C2D3] lg:px-3.5 lg:py-2 lg:text-sm"
+                    className="whitespace-nowrap rounded-lg border border-brand-border bg-elevated px-3 py-1.5 text-xs font-medium text-white-100 lg:px-3.5 lg:py-2 lg:text-sm"
                   >
                     {item}
                   </span>
@@ -162,7 +157,7 @@ export const BentoGridItem = ({
                 ].map((item, idx) => (
                   <span
                     key={`${item}-${idx}`}
-                    className="whitespace-nowrap rounded-lg border border-white/[0.08] bg-[#10132E] px-3 py-1.5 text-xs font-medium text-[#C1C2D3] lg:px-3.5 lg:py-2 lg:text-sm"
+                    className="whitespace-nowrap rounded-lg border border-brand-border bg-elevated px-3 py-1.5 text-xs font-medium text-white-100 lg:px-3.5 lg:py-2 lg:text-sm"
                   >
                     {item}
                   </span>
@@ -190,7 +185,7 @@ export const BentoGridItem = ({
                 title={copied ? "Email copied" : "Copy my email"}
                 icon={<CopyIcon className="w-4 h-4" />}
                 position="left"
-                otherClasses="!bg-[#161a31]"
+                otherClasses="!bg-elevated"
                 handleClick={handleCopy}
               />
             </div>
