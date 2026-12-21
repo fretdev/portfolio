@@ -85,13 +85,16 @@ export const BentoGridItem = ({
       )}
     >
       <div className={`${id === 6 && "flex justify-center"} h-full w-full`}>
-        <div className="w-full h-full absolute">
+        <div className={`w-full h-full absolute`}>
           {img && (
             <img
               src={img}
               alt={img}
               className={cn(imgClassName, "object-cover object-center")}
             />
+          )}
+          {id === 1 && (
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
           )}
         </div>
         <div
